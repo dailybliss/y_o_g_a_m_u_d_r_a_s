@@ -14,12 +14,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Petit+Formal+Script&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"Mudra Library","description":"A complete A-to-Z collection of yoga mudra cards — key benefits, duration and step-by-step guides for every hand mudra.","url":"https://yogamudras.co/library/","isPartOf":{"@type":"WebSite","url":"https://yogamudras.co/"}}
 </script>
@@ -143,15 +137,16 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 @media(max-width:640px){
   :root{--side-w:100%}
   .lib-body{grid-template-columns:1fr;padding:0 16px}
-  .az-sidebar{position:static;border-right:none;border-bottom:1px solid var(--line);padding:14px 0 16px;height:auto}
-  .az-grid{display:flex;flex-wrap:wrap;gap:2px;grid-template-columns:unset;grid-template-rows:unset;grid-auto-flow:unset}
+  .lib-body{min-width:0}
+  .az-sidebar{position:sticky;top:calc(var(--nav-h) + 68px);z-index:90;background:var(--paper);border-right:none;border-bottom:1px solid var(--line);padding:9px 12px;height:auto;margin:0 -12px;min-width:0;max-width:100vw}
+  .az-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:3px 2px;grid-template-columns:unset;grid-template-rows:unset;grid-auto-flow:unset}
+  .az-link{flex:0 0 auto}
   .az-label{display:none}
   .cards-panel{padding:24px 0 48px}
   .lib-header{padding:36px 20px 30px}
   .search-wrap{padding:12px 16px}
   .lib-body{padding:0 12px}
-  .az-link{width:30px;height:30px;font-size:.88rem;border-radius:7px}
-  .az-grid{gap:1px}
+  .az-link{width:26px;height:26px;font-size:.82rem;border-radius:7px}
   .cards-panel{padding:24px 0 48px 12px}
   .mcard{grid-template-columns:68px 1fr}
   .mcard-img svg{width:38px;height:38px}
